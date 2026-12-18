@@ -1,0 +1,13 @@
+{
+  "itemGroup.the_thumb_afbe22e": "The Thumb Tab",
+  "block.the_thumb_afbe22e.example_block": "Example Block",
+  "item.the_thumb_afbe22e.example_item": "Example Item",
+
+  "the_thumb_afbe22e.configuration.title": "the_thumb_afbe22e Configs",
+  "the_thumb_afbe22e.configuration.section.the_thumb_afbe22e.common.toml": "the_thumb_afbe22e Configs",
+  "the_thumb_afbe22e.configuration.section.the_thumb_afbe22e.common.toml.title": "the_thumb_afbe22e Configs",
+  "the_thumb_afbe22e.configuration.items": "Item List",
+  "the_thumb_afbe22e.configuration.logDirtBlock": "Log Dirt Block",
+  "the_thumb_afbe22e.configuration.magicNumberIntroduction": "Magic Number Text",
+  "the_thumb_afbe22e.configuration.magicNumber": "Magic Number"
+}

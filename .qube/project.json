@@ -1,0 +1,12 @@
+{
+  "mod_id": "the_thumb_afbe22e",
+  "project_id": "65c9b975-0daf-4945-84e2-be26476a2e34",
+  "repository_id": "1501572822",
+  "schema_version": 2,
+  "template": {
+    "id": "neoforge",
+    "revision": null,
+    "sha256": null,
+    "version": "26.3"
+  }
+}
